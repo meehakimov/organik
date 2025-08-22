@@ -1,0 +1,202 @@
+.intro{
+    margin-top: 120px;
+    padding: 20px;
+    background-color: #f2f0f1; 
+    height:100vh;
+    width: 100%;
+    background-image: url("../img/home/intro.png");
+    background-repeat: no-repeat;
+    background-position: right center; 
+    background-size: cover;   
+    display: flex;
+    align-items: center;        
+}
+.intro__content{
+    width: 100%;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    
+    
+}
+.intro__content__item{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.intro__content__title{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: var(--blue);
+    font-size: var(--fs-title);
+}
+.item__top__subtitle{
+    color: var(--green);
+    font-size: var(--fs-content-cart);
+    font-style: italic;
+    font-family:initial;
+}
+.inrto__link{
+    width: 30%;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:var(--bc);
+    color: var(--blue);
+    font-weight: 600;
+    border: 3px solid var(--yellow);
+    border-radius: 8px;
+    transition: var(--transition);
+}
+.inrto__link:hover{
+    background-color:var(--yellow) ;
+    color: var(--black);
+}
+.sales{
+    width: 100%;
+    padding: 100px;
+    background-color: var(--white);
+}
+.sales__content{
+    width: 100%;
+    display: flex;
+    padding: 0px;
+    justify-content: space-between;
+    gap: 30px;
+}
+.sales__content__item{
+    width: 50%;
+    padding: 70px 60px ;
+    background-image:url("../img/home/background.jpg");
+    font-size:var(--fs-content-cart);
+    color: var(--white);
+    border-radius: 12px;
+}
+.sales__content__item1{
+    width: 50%;
+    padding: 70px 60px ;
+    background-image:url("../img/home/background1.png");
+    font-size:var(--fs-content-cart);
+    color: var(--blue);
+    border-radius: 12px;
+}
+.seles__content__item__title{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.sales__top__subtitle{
+    color: var(--white);
+    font-size: 25px;
+    font-style: italic;
+    font-family:initial;
+}
+.sales__top__subtitle1{
+    color: var(--green);
+    font-size: 25px;
+    font-style: italic;
+    font-family:initial;
+}
+.about{
+    padding: 60px 20px;
+    background: var(--bc);
+    width: 100%;
+}
+.about__content{
+    width: 100%;
+    padding:0px;
+    display: flex;
+    gap: 20px;
+}
+.about__content img{
+    width: 50%;
+    height: 50%;
+}
+.about__content__left{
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: flex-start;
+
+}
+.about__content__left__top{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.about__content__item__title{
+    width: 100%;
+    font-size: var(--fs-content-page);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    color: var(--blue);
+    font-weight: 700;
+}
+.about__top__subtitle{
+    color: var(--green);
+    font-size: var(--fs-content-cart);
+    font-style: italic;
+    font-family:initial;
+}
+.about__content__left__top p{
+    color: var(--black);
+    font-size: var(--fs-text);
+    line-height: 165%;
+    font-weight: 500;
+}
+.about__content__left__center{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.left__center__item{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.left__center__icon img{
+    width: 80px;
+    height: 80px;
+}
+.left__center__about{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.left__center__about b{
+    color: var(--blue);
+    font-size: var(--fs-subtitle);
+    font-weight: 700;
+}
+.left__center__about p{
+    color: var(--black);
+    font-size: var(--fs-text);
+    line-height: 150%;
+    font-weight: 500;
+}
+.link__to__shop{
+    padding: 20px 40px;
+    background: var(--bc);
+    border: 3px solid var(--blue);
+    color: var(--blue);
+    font-size: var(--fs-text);
+    font-weight: 600;
+    border-radius:12px ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+.link__to__shop:hover{
+    background: var(--blue);
+    color: var(--white);
+}
